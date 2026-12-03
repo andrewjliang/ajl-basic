@@ -1,8 +1,13 @@
 \usepackage[scaled=0.75]{beramono}
+\usepackage{natbib}
+\bibliographystyle{cr_apsa}
+\bibpunct{(}{)}{;}{a}{}{,}
 \usepackage{amsmath}
 \usepackage{bm}
 \newcommand{\E}{\mathbb{E}}
+\usepackage{indentfirst}
 \setlength{\parindent}{2em}
+\usepackage{microtype}
 \newcommand{\indep}{\!\perp\!\!\!\perp}
 \newcommand{\argmin}{\mathop{\text{arg~min}}\limits}
 \usepackage{tikz}
@@ -19,12 +24,14 @@
 \addtolength{\topmargin}{-0.5in}%
 \geometry{left=1.0in,right=1.0in,top=1.0in,bottom=1.0in}
 \usepackage{fontspec}
+\usepackage{unicode-math}
 \usepackage{titlesec}
 \titleformat{\section}{\sffamily\Large\bfseries}{\thesection}{1em}{}
 \titleformat{\subsection}{\sffamily\large\bfseries}{\thesubsection}{1em}{}
-\titleformat{\subsubsection}{\sffamily\large\bfseries}{\thesubsubsection}{1em}{}
+\titleformat{\subsubsection}{\sffamily\normalsize\bfseries}{\thesubsubsection}{1em}{}
 \usepackage{titling}
 \setmainfont{Times New Roman}
 \setsansfont{Public Sans}
+\setmathfont{XITSMath-Regular.otf}
 \newfontfamily\titlefont{Public Sans}
 \renewcommand{\maketitlehooka}{\titlefont}
